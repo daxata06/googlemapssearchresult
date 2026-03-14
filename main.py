@@ -9,7 +9,7 @@ def main(cid: str, query: str):
     page = 1
     while finding: 
      if page>5:
-       print("Уже проверили 100 записей и ничего не нашли!")
+       print("Уже проверили 50 записей и ничего не нашли!")
        return
      try:
         place_position = find_position(
