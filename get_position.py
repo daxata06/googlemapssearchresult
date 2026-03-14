@@ -30,7 +30,7 @@ def find_position(page: int, cid: str, query: str) -> dict:
               "rating": p["rating"],
               "website": get_link_to_site(cid),
       }
-    if len(r_json["places"])<10:
+  if len(r_json["places"])<10:
       raise AllPlacesIteratedException
   return None
 
