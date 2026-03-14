@@ -1,0 +1,4 @@
+
+
+class AllPlacesIteratedException(Exception):
+    pass
